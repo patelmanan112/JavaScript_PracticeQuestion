@@ -12,6 +12,8 @@ function bubbleSort(arr1){
         }
     }
       console.log(arr1);
-      return arr1
+      return arr1[arr1.length -2]
 }
-console.log(bubbleSort([1,4,5,54,2,5,72,89]));
+console.log(bubbleSort([10 , 27,3]));
+
+
