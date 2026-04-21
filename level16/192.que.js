@@ -25,4 +25,4 @@ function binarySearch(arr, k) {
     }
     return       storeFirst == undefined? 0:storeLast - storeFirst +1
 }
-console.log(binarySearch([5, 5, 5, 5, 5], 1));
+console.log(binarySearch([1, 1, 5, 5, 7], 5));
